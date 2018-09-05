@@ -8,6 +8,6 @@ Development workflow:
 ## Gulp task runner
 * you must have Gulp, Node, and NPM installed and running on your computer.
 ## NetBeans IDE
-* 
+* when creating a new project you, choose a new PHP Application with Existing Sources 
 
 
